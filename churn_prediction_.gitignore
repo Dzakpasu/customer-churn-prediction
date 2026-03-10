@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+**/.DS_Store
+__MACOSX/
+
+# CatBoost training artefacts
+catboost_info/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large model files (optional — uncomment if you don't want to commit these)
+# models/*.pkl
+# models/*.pt
+# models/*.npy
